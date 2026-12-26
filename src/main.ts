@@ -11,7 +11,7 @@ async function bootstrap() {
   const app: INestMicroservice = await NestFactory.createMicroservice(AppModule, {
     transport: Transport.GRPC,
     options: {
-      url: '0.0.0.0:50051',
+      url: '0.0.0.0:50051', 
       package: protobufPackage,
       protoPath: join(__dirname, '../proto/auth.proto'),
     },
